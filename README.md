@@ -4,7 +4,7 @@ A macOS menu bar app that softens large white areas in Dark Mode. It works indep
 
 ## Install
 
-[Download the latest DMG](https://github.com/thanhhoa214/homebrew-owlhelper/releases/download/v1.0.0/OwlHelper-1.0.0.dmg), open it, and drag OwlHelper into Applications.
+[Download the latest DMG](https://github.com/thanhhoa214/homebrew-owlhelper/releases/download/v1.0.1/OwlHelper-1.0.1.dmg), open it, and drag OwlHelper into Applications.
 
 Or install with Homebrew.
 
@@ -19,6 +19,8 @@ brew install --cask thanhhoa214/owlhelper/owlhelper
 3. Choose **Dim** to soften bright backgrounds or **Invert** to reverse colors inside them, including text, images and video. Adjust **Strength** for each mode.
 
 **Auto refresh** speeds up shape detection while you scroll, up to 30 Hz on the active display. When scrolling stops it returns to 1 Hz. Moving video can still update between shape checks. Switch Auto off to select a manual rate.
+
+Hover over **Performance** or its info icon to see recorded Invert benchmarks for idle and scrolling. Move the pointer away to return to the controls.
 
 ## Privacy
 
