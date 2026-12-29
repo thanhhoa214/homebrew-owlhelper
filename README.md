@@ -2,7 +2,7 @@
 
 A macOS menu bar app that softens large white areas in Dark Mode. It works independently on each connected display. Requires macOS 14 or later on Apple silicon or Intel.
 
-[Try the interactive preview](https://cogon.studio/owlhelper/) · [All releases](https://github.com/thanhhoa214/homebrew-owlhelper/releases) · [Report an issue](https://github.com/thanhhoa214/homebrew-owlhelper/issues)
+[Try the interactive preview](https://cogon.studio/owlhelper/) · [Source code](https://github.com/cogon-studio/owlhelper) · [All releases](https://github.com/thanhhoa214/homebrew-owlhelper/releases) · [Report an issue](https://github.com/cogon-studio/owlhelper/issues)
 
 ## Install
 
