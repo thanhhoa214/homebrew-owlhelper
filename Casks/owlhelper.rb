@@ -1,6 +1,6 @@
 cask "owlhelper" do
-  version "1.0.1"
-  sha256 "f2c9a1ec7cdb1b6ae8e2e9661ae807daa0eb94ac97137bce0d7526eefaef8e66"
+  version "1.0.2"
+  sha256 "b46e23663aacfdac3f241c2b36c49be3f8ba0e2293c6a46bbf29e9910b63e49e"
 
   url "https://github.com/thanhhoa214/homebrew-owlhelper/releases/download/v#{version}/OwlHelper-#{version}.dmg"
   name "OwlHelper"
